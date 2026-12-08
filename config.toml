@@ -1,0 +1,23 @@
+[app]
+name = "E-NOSE SIGNAL LAB V2.0"
+subtitle = "Multi-Dataset DSP Workstation — Departemen Teknik Instrumentasi, Fakultas Vokasi ITS"
+lecturer = "Ahmad Radhy, S.Si., M.Si."
+version = "2.0.0"
+
+[paths]
+datasets_dir = "Datasets"
+exports_dir = "exports"
+python_src = "python"
+python_libs = ".pylibs"
+python_executable = "C:\\Users\\LOQ\\AppData\\Roaming\\uv\\python\\cpython-3.14.6-windows-x86_64-none\\python.exe"
+
+[worker]
+timeout_seconds = 60
+max_plot_points = 4000
+
+[ui]
+theme = "light_scientific"
+default_window_width = 1440.0
+default_window_height = 900.0
+min_window_width = 1200.0
+min_window_height = 720.0
